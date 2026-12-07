@@ -1,7 +1,9 @@
 {
-  "name": "react-example",
+  "name": "evtol-viewer",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "Procedural Three.js interactive 3D viewer for a tandem-wing electric VTOL aircraft.",
+  "author": "Eng. Yousef Hosny Saad",
   "type": "module",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",

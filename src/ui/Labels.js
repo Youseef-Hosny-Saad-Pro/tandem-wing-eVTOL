@@ -6,7 +6,7 @@ export const LABELS = {
   en: {
     dir: 'ltr',
     title: 'Atea Tandem-Wing eVTOL',
-    subtitle: '8-Fan Hybrid Electric VTOL',
+    subtitle: '8-Fan Hybrid Electric VTOL · Eng. Yousef Hosny Saad',
     switchLangBtn: 'العربية',
     hidePanel: 'Hide Panel',
     showPanel: 'Show Panel',
@@ -82,7 +82,7 @@ export const LABELS = {
   ar: {
     dir: 'rtl',
     title: 'طائرة Atea الترادفية الكهربائية',
-    subtitle: 'طائرة إقلاع عمودي هجينة بـ 8 مراوح',
+    subtitle: 'طائرة إقلاع عمودي هجينة بـ 8 مراوح · م. يوسف حسني سعد',
     switchLangBtn: 'English',
     hidePanel: 'إخفاء اللوحة',
     showPanel: 'إظهار اللوحة',
